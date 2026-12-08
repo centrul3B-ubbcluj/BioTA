@@ -74,3 +74,15 @@ Confirm image provenance, reuse permissions and appropriate credits before publi
 ## Version
 
 Version 14 — centred photographic academic layout.
+
+## Explore card photographs
+
+Five additional photographs supplied in round2.zip are stored locally. All eight Explore cards use distinct images. Conference stock photographs are illustrative; confirm reuse permissions before publication.
+
+
+## Responsive layout (version 16)
+
+- Desktop: four Explore columns; centred 1280 px maximum width.
+- Tablet: two columns; collapsible navigation below 900 px.
+- Phone: single-column Explore cards; two speaker columns where space permits.
+- Replace the three HTML files to update an existing version 15 deployment.
