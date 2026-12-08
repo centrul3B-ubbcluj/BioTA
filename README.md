@@ -92,3 +92,14 @@ Five additional photographs supplied in round2.zip are stored locally. All nine 
 - Nine cards, including a combined Organisers & Contact card.
 - Three desktop columns, two tablet columns and one phone column.
 - All nine card images are distinct; existing local assets are reused.
+
+## Discipline images
+
+User-supplied WebP images stored locally in images/. Source credits below are carried over from the previous version; confirm that the supplied files correspond to these sources. Display resized/cropped with CSS.
+- [Phengaris teleius](https://commons.wikimedia.org/wiki/File:Phengaris_teleius_294A2918.jpg) — Christian Pirkl, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- [Phylogenetic tree of life](https://commons.wikimedia.org/wiki/File:Phylogenetic_Tree_of_Life.png) — Crion, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+- [Nautilus shell](https://commons.wikimedia.org/wiki/File:Nautilus_shell-1.jpg) — Gardemarin1, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+
+## Discipline card layout
+
+Molecular biology, Earth sciences, then ecology. Images occupy approximately the top third and fade into each card using a CSS gradient mask. Local image references are used; prior source credits are retained. The butterfly is visually centred using CSS.
