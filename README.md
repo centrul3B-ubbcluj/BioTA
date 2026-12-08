@@ -1,21 +1,76 @@
-Upload all files to the GitHub Pages root. index.html is English; ro.html Romanian; hu.html Hungarian.
+# Bio.T.A. 2027
 
-Each page has its own localized annual settings and content; update all three when dates or policies change.
+**Biodiversity, Traditions and Present**  
+12th edition · 14–15 May 2027 · Cluj-Napoca, Romania
 
-The conference language remains English. Draft policies and awards require approval.
+The official conference website project for Bio.T.A., organised by the Faculty of Biology and Geology and the Centre for Systems Biology, Biodiversity and Bioresources (3B) at Babeș-Bolyai University.
 
-Typography: Manrope and Source Sans 3 load from Google Fonts; system fallbacks work offline. Hero logo opacity is 40%, set in CSS.
+## Website features
 
-Original logo artwork is unchanged.
+- Trilingual content: English, Romanian and Hungarian.
+- Responsive, centred academic layout.
+- Dropdown navigation with five main menu items.
+- Local, optimised WebP photographs.
+- Manrope and Source Sans 3 typography, with system font fallbacks.
+- Static HTML, CSS and JavaScript; no build process required.
 
-Photographic design preview: external image URLs require internet and may fail.
+The conference language is English.
 
-Obtain reuse permissions and replace illustrative event images with Bio.T.A. originals before publishing.
+## Repository structure
 
-Header: calatoriicuizistoric.ro; garden: UBB; museum: cimec.ro; event examples: Fusion Conferences and AD/PD; portraits: official Bio.T.A. 2026 faculty page. White logo is a CSS silhouette, not a traced outline.
+```text
+.
+├── index.html          # English (default)
+├── ro.html             # Romanian
+├── hu.html             # Hungarian
+├── biota-logo.webp     # Conference emblem
+├── images/             # Local photographs and speaker portraits
+└── README.md           # Project documentation
+```
 
-Version 12: five main navigation items, native dropdowns, keyboard and touch support. Home via header wordmark. Existing photo limitations unchanged.
+## Deployment on GitHub Pages
 
-All supplied photographs are stored in images/ as WebP.
+1. Upload the extracted website files to the repository root.
+2. Open **Settings → Pages** in the repository.
+3. Under **Build and deployment**, select:
+   - Source: `Deploy from a branch`
+   - Branch: `main`
+   - Folder: `/ (root)`
+4. Click **Save** and wait for deployment to complete.
+5. Open the published URL displayed in the Pages settings.
 
-Additional portraits are included for future archive use; conference photos are illustrative pending provenance confirmation.
+Subsequent commits to the publishing branch trigger automatic updates.
+
+## Local preview
+
+Open `index.html` in a web browser. Keep the `images/` folder and logo alongside the HTML files. Photographs are stored locally; Google Fonts requires internet access, but fallback fonts are available offline.
+
+## Maintaining the website
+
+Update all three HTML files when changing conference information:
+
+- Dates, deadlines and registration details.
+- Scientific programme and invited speakers.
+- Venue and field-trip information.
+- Meeting prizes and conference policies.
+- Contact information and previous editions.
+
+Keep image filenames and relative paths consistent across all language versions. Additional portraits are included for future archive use.
+
+## Photographs and permissions
+
+Photographic source material includes the Cluj panorama from calatoriicuizistoric.ro, Botanical Garden imagery from UBB, museum imagery from cimec.ro, illustrative conference photographs from Fusion Conferences and AD/PD, and speaker portraits from the official Bio.T.A. faculty website.
+
+Confirm image provenance, reuse permissions and appropriate credits before public publication. Replace illustrative conference photographs with authentic Bio.T.A. photographs where possible. The white hero emblem is a CSS silhouette rather than a traced outline.
+
+## Publication checklist
+
+- [ ] Confirm dates, deadlines and registration links.
+- [ ] Approve the draft code of conduct and meeting prizes.
+- [ ] Verify speaker information and photographic permissions.
+- [ ] Check all three language versions and mobile navigation.
+- [ ] Test the published website and internal links.
+
+## Version
+
+Version 14 — centred photographic academic layout.
