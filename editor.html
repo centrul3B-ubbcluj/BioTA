@@ -3,32 +3,33 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BioTA · Tartalomkezelő</title><link rel="stylesheet" href="editor.css">
+<script defer src="editor-i18n.js"></script>
 <script defer src="editor.js"></script>
 </head>
 <body>
 <header class="top">
-  <div class="brand"><strong>Bio<span>TA</span></strong><div>Konferencia · Tartalomkezelő</div></div>
-  <div class="head-actions"><a href="index.html" target="_blank" rel="noopener">Weboldal ↗</a><label class="button secondary">JSON-fájlok megnyitása<input id="import" type="file" accept=".json,application/json" multiple hidden></label><button id="export" class="primary" disabled>Frissítés letöltése (.zip)</button></div>
+  <div class="brand"><strong>Bio<span>TA</span></strong><div data-i18n="Konferencia · Tartalomkezelő">Konferencia · Tartalomkezelő</div></div>
+  <div class="head-actions"><label class="ui-language"><span data-i18n="Kezelőfelület nyelve">Kezelőfelület nyelve</span><select id="ui-lang" data-i18n-aria="Kezelőfelület nyelve"><option value="en">English</option><option value="ro">Română</option><option value="hu" selected>Magyar</option></select></label><a href="index.html" target="_blank" rel="noopener" data-i18n="Weboldal ↗">Weboldal ↗</a><label class="button secondary"><span data-i18n="JSON-fájlok megnyitása">JSON-fájlok megnyitása</span><input id="import" type="file" accept=".json,application/json" multiple hidden></label><button id="export" class="primary" disabled data-i18n="Frissítés letöltése (.zip)">Frissítés letöltése (.zip)</button></div>
 </header>
 <div id="status" role="status" class="status">A tartalom betöltése…</div>
 <div class="layout">
 <aside class="sidebar">
-  <nav aria-label="Szerkesztési területek" id="nav">
-    <button data-tab="conference" class="active">Konferencia adatai</button>
-    <button data-tab="home">Főoldal és menü</button>
-    <button data-tab="programme">Tudományos program</button>
-    <button data-tab="registration">Regisztráció és díjak</button>
-    <button data-tab="speakers">Meghívott előadók</button>
-    <button data-tab="themes">Tudományterületek</button>
-    <button data-tab="archive">Korábbi konferenciák</button>
-    <button data-tab="advanced">Haladó szerkesztés</button>
+  <nav aria-label="Szerkesztési területek" data-i18n-aria="Szerkesztési területek" id="nav">
+    <button data-tab="conference" class="active" data-i18n="Konferencia adatai">Konferencia adatai</button>
+    <button data-tab="home" data-i18n="Főoldal és menü">Főoldal és menü</button>
+    <button data-tab="programme" data-i18n="Tudományos program">Tudományos program</button>
+    <button data-tab="registration" data-i18n="Regisztráció és díjak">Regisztráció és díjak</button>
+    <button data-tab="speakers" data-i18n="Meghívott előadók">Meghívott előadók</button>
+    <button data-tab="themes" data-i18n="Tudományterületek">Tudományterületek</button>
+    <button data-tab="archive" data-i18n="Korábbi konferenciák">Korábbi konferenciák</button>
+    <button data-tab="advanced" data-i18n="Haladó szerkesztés">Haladó szerkesztés</button>
   </nav>
-  <div class="sidebar-note"><strong>Helyi szerkesztés</strong><p>A változások nem kerülnek automatikusan a nyilvános weboldalra. Exportáld a frissítést, majd töltsd fel a GitHubra.</p></div>
+  <div class="sidebar-note"><strong data-i18n="Helyi szerkesztés">Helyi szerkesztés</strong><p data-i18n="A változások nem kerülnek automatikusan a nyilvános weboldalra. Exportáld a frissítést, majd töltsd fel a GitHubra.">A változások nem kerülnek automatikusan a nyilvános weboldalra. Exportáld a frissítést, majd töltsd fel a GitHubra.</p></div>
 </aside>
 <main>
-  <div class="workspace-header"><div><h1 id="page-title">Konferencia adatai</h1><p id="page-description"></p></div><div class="langs" id="langs" aria-label="Tartalom nyelve"><button data-lang="en" aria-pressed="false">EN</button><button data-lang="ro" aria-pressed="false">RO</button><button data-lang="hu" aria-pressed="true">HU</button></div></div>
-  <div class="workspace"><section class="panel" id="controls" aria-label="Szerkesztés"></section><section class="panel preview-panel" id="preview-panel"><div class="preview-head"><h2>Előnézet</h2><span>Nem publikált változat</span></div><iframe id="preview" title="Szerkesztett tartalom előnézete" sandbox="" referrerpolicy="no-referrer"></iframe></section></div>
+  <div class="workspace-header"><div><h1 id="page-title">Konferencia adatai</h1><p id="page-description"></p></div><div id="content-language" class="content-language"><span data-i18n="Tartalom nyelve">Tartalom nyelve</span><div class="langs" id="langs" aria-label="Tartalom nyelve" data-i18n-aria="Tartalom nyelve"><button data-lang="en" aria-pressed="false">EN</button><button data-lang="ro" aria-pressed="false">RO</button><button data-lang="hu" aria-pressed="true">HU</button></div></div></div>
+  <div class="workspace"><section class="panel" id="controls" aria-label="Szerkesztés" data-i18n-aria="Szerkesztés"></section><section class="panel preview-panel" id="preview-panel"><div class="preview-head"><h2 data-i18n="Előnézet">Előnézet</h2><span data-i18n="Nem publikált változat">Nem publikált változat</span></div><iframe id="preview" title="Szerkesztett tartalom előnézete" data-i18n-title="Szerkesztett tartalom előnézete" sandbox="" referrerpolicy="no-referrer"></iframe></section></div>
 </main>
 </div>
-<footer><span id="changed">Nincs módosítás.</span><button id="reset" class="secondary" disabled>Változások elvetése</button><button id="export-one" class="secondary" disabled>Aktuális JSON letöltése</button></footer>
+<footer><span id="changed">Nincs módosítás.</span><button id="reset" class="secondary" disabled data-i18n="Változások elvetése">Változások elvetése</button><button id="export-one" class="secondary" disabled data-i18n="Aktuális JSON letöltése">Aktuális JSON letöltése</button></footer>
 </body></html>
