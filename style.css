@@ -142,3 +142,16 @@ body{width:calc(100% - 48px);max-width:1280px} img{max-width:100%;height:auto} m
  @media(max-width:680px){.profile-layout{grid-template-columns:1fr}.profile-layout img{max-width:320px}}
  
 .profile-copy h2{font-size:clamp(23px,3vw,30px);margin:0 0 16px}.original-bio p,.original-bio li{font-size:16px;line-height:1.75}.original-bio ol{padding-left:1.5em;margin-bottom:1.2em}.original-bio li+li{margin-top:.65em}
+/* Full-bleed illustrated headers: preserve proportions and crop to the card width. */
+#themes .tile:nth-child(n) .discipline-photo{width:calc(100% + 36px);max-width:none;transform:none;object-fit:cover;object-position:50% 18%;height:100px;margin:0 -18px 3px;opacity:1;}
+/* Oversized artwork, cropped at the tile edges without distortion. */
+#themes .tile:nth-child(1) .discipline-photo{width:calc(120% + 43.2px);margin-inline:calc(-10% - 21.6px);object-position:50% 19%;}
+#themes .tile:nth-child(2) .discipline-photo{width:calc(175% + 63px);margin-inline:calc(-37.5% - 31.5px);object-position:50% 48%;}
+#themes .tile:nth-child(3) .discipline-photo{width:calc(140% + 50.4px);margin-inline:calc(-20% - 25.2px);object-position:50% 28%;}
+/* Conference title lockup: two-line brand matches the height of the year. */
+.hero h1.hero-lockup{font-size:clamp(56px,8.75vw,120px);display:flex;align-items:center;gap:.12em;line-height:1;white-space:nowrap;letter-spacing:-.045em;}
+.hero h1 .hero-brand{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:.035em;font:inherit;line-height:1;}
+.hero h1 .hero-name{font-size:.73em;font-weight:600;line-height:.92;letter-spacing:-.045em;}
+.hero h1 .hero-brand .symposium-label{font-size:.225em;line-height:1;letter-spacing:.14em;margin:0;font-weight:500;}
+.hero h1 .hero-year{font-size:1.06em;line-height:.879em;font-weight:400;letter-spacing:-.055em;}
+@media(max-width:760px){.hero h1.hero-lockup{font-size:clamp(55px,13vw,82px);}}
