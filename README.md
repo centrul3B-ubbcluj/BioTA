@@ -4,7 +4,7 @@ Upload the contents of this folder to the GitHub Pages root. Remove obsolete HTM
 - index.html: single public entry point; app.js: routing and rendering; style.css: shared styling.
 - conference.json: annual registration settings and displayed date. Other year references in translated content must also be updated manually.
 - translations.json: localized home sections and navigation; archive.json: localized archive sections; speakers.json: localized speaker profiles; profile-chrome.json: profile navigation.
-- editor.html: local JSON field editor. Open a file, choose a record, edit fields, export and replace the original. Rich text fields contain HTML; adding records or changing structure requires editing JSON directly. The editor does not publish changes or require credentials.
+- editor.html, editor.css, editor.js: Hungarian-language visual content editor. Open editor.html on the hosted site or local HTTP server; it loads the current JSON content. It can also import the six JSON files manually. It exports changes and staged media as a ZIP with an update/ directory. It does not publish changes or require credentials.
 - archive-documents, pdfjs, archive-reader.js/css: original PDFs and continuous reader.
 
 New routes: index.html?lang=ro&page=home, index.html?lang=en&page=archive&year=2025, index.html?page=speaker&id=diana-sahy&lang=en. Old standalone URLs are not retained.
@@ -19,3 +19,17 @@ New routes: index.html?lang=ro&page=home, index.html?lang=en&page=archive&year=2
 - themes.json: editable history, present research directions, infrastructure and official source links in EN/RO/HU.
 - Example: index.html?lang=en&page=theme&topic=molecular (topics: molecular, earth, ecology).
 - The three scientific perspective cards open the respective pages. Departmental descriptions are summaries of official sources, not independent rankings.
+
+
+## Visual content editor
+
+1. Open `editor.html` on your GitHub Pages website or start a local server with `python -m http.server 8000` and open `http://localhost:8000/editor.html`.
+2. Select the editing module and language. Modify text in fields; the preview reflects your local changes. Change the annual settings only after confirmation, and review hard-coded year/edition mentions in all current-edition texts.
+3. To add a keynote, select Invited speakers and add the name, affiliation, biography and portrait. A new profile is created in all three languages; translate the text afterwards. The current keynote placeholder, if present, is replaced.
+4. To add an archived edition, create a new year with three localized summaries and optional PDF files. Add archived speakers using the speaker editor.
+5. The media controls stage replacement images and documents in the `images/` and `archive-documents/` paths. Check the preview and ensure the data is correct before exporting. Use unique filenames or intentionally replace the corresponding existing file.
+6. Click **Frissítés letöltése (.zip)**. Extract the ZIP and upload the contents of the `update/` directory, preserving folder structure. Commit the changes and reload the editor only after GitHub Pages publishes the update.
+
+The editor does not require passwords, tokens, a database or ChatGPT. It does not authenticate editors because it cannot commit to or edit the hosted site: publishing remains restricted to repository collaborators. Unsaved changes exist only in the open browser tab, so export before closing or reloading. The preview is a simplified, isolated view, not a fully interactive copy of the public website. Use the local HTTP server to verify all pages before publication.
+
+The registration dates and public link are in conference.json; fee descriptions and payment instructions are in the localized registration section. The admin does not process payments or collect participant data. For new editions, manually review dates, year references, registration settings, prices and current speaker/committee lists in all languages.

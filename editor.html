@@ -1,2 +1,34 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>BioTA local editor</title><style>body{font:16px system-ui;max-width:900px;margin:30px auto;padding:16px;background:#f5f9f5;color:#304942}label{display:block;margin:12px 0}input,textarea,select,button{font:inherit;padding:8px;max-width:100%;box-sizing:border-box}textarea{width:100%;min-height:180px}input{width:100%}button{cursor:pointer}pre{white-space:pre-wrap}</style><h1>BioTA local editor</h1><p>Open a JSON file from the website folder, edit its fields, then export and replace the original file. Changes are not published automatically.</p><input type="file" accept=".json" id="file"><label>Data record <select id="record"></select></label><div id="fields"></div><button id="save">Export updated JSON</button><p id="status" role="status"></p><script>
-let data,name,path=[];const $=id=>document.getElementById(id);function records(obj,p=[]){let result=[];if(obj&&typeof obj==='object'&&!Array.isArray(obj)){if(Object.values(obj).some(v=>v===null||typeof v!=='object'))result.push(p);for(const [k,v] of Object.entries(obj))if(v&&typeof v==='object'&&!Array.isArray(v))result.push(...records(v,[...p,k]));}return result}function render(){path=JSON.parse($('record').value);let obj=path.reduce((a,k)=>a[k],data);$('fields').replaceChildren();for(const [k,v] of Object.entries(obj)){if(v&&typeof v==='object')continue;let label=document.createElement('label');label.textContent=k;let field=document.createElement(typeof v==='string'&&v.length>100?'textarea':'input');field.value=v??'';field.addEventListener('input',()=>{obj[k]=typeof v==='number'?Number(field.value):typeof v==='boolean'?field.value==='true':field.value===''&&v===null?null:field.value});label.append(field);$('fields').append(label)}}$('file').onchange=async()=>{try{let f=$('file').files[0];name=f.name;data=JSON.parse(await f.text());$('record').replaceChildren();for(const p of records(data)){let o=document.createElement('option');o.value=JSON.stringify(p);o.textContent=p.join(' / ')||'General settings';$('record').append(o)}render();$('status').textContent='Loaded '+name}catch(e){$('status').textContent=e.message}};$('record').onchange=render;$('save').onclick=()=>{if(!data)return;let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};</script></html>
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BioTA · Tartalomkezelő</title><link rel="stylesheet" href="editor.css">
+<script defer src="editor.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><strong>Bio<span>TA</span></strong><div>Konferencia · Tartalomkezelő</div></div>
+  <div class="head-actions"><a href="index.html" target="_blank" rel="noopener">Weboldal ↗</a><label class="button secondary">JSON-fájlok megnyitása<input id="import" type="file" accept=".json,application/json" multiple hidden></label><button id="export" class="primary" disabled>Frissítés letöltése (.zip)</button></div>
+</header>
+<div id="status" role="status" class="status">A tartalom betöltése…</div>
+<div class="layout">
+<aside class="sidebar">
+  <nav aria-label="Szerkesztési területek" id="nav">
+    <button data-tab="conference" class="active">Konferencia adatai</button>
+    <button data-tab="home">Főoldal és menü</button>
+    <button data-tab="programme">Tudományos program</button>
+    <button data-tab="registration">Regisztráció és díjak</button>
+    <button data-tab="speakers">Meghívott előadók</button>
+    <button data-tab="themes">Tudományterületek</button>
+    <button data-tab="archive">Korábbi konferenciák</button>
+    <button data-tab="advanced">Haladó szerkesztés</button>
+  </nav>
+  <div class="sidebar-note"><strong>Helyi szerkesztés</strong><p>A változások nem kerülnek automatikusan a nyilvános weboldalra. Exportáld a frissítést, majd töltsd fel a GitHubra.</p></div>
+</aside>
+<main>
+  <div class="workspace-header"><div><h1 id="page-title">Konferencia adatai</h1><p id="page-description"></p></div><div class="langs" id="langs" aria-label="Tartalom nyelve"><button data-lang="en" aria-pressed="false">EN</button><button data-lang="ro" aria-pressed="false">RO</button><button data-lang="hu" aria-pressed="true">HU</button></div></div>
+  <div class="workspace"><section class="panel" id="controls" aria-label="Szerkesztés"></section><section class="panel preview-panel" id="preview-panel"><div class="preview-head"><h2>Előnézet</h2><span>Nem publikált változat</span></div><iframe id="preview" title="Szerkesztett tartalom előnézete" sandbox="" referrerpolicy="no-referrer"></iframe></section></div>
+</main>
+</div>
+<footer><span id="changed">Nincs módosítás.</span><button id="reset" class="secondary" disabled>Változások elvetése</button><button id="export-one" class="secondary" disabled>Aktuális JSON letöltése</button></footer>
+</body></html>
