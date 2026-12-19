@@ -8,3 +8,9 @@ Upload the contents of this folder to the GitHub Pages root. Remove obsolete HTM
 - archive-documents, pdfjs, archive-reader.js/css: original PDFs and continuous reader.
 
 New routes: index.html?lang=ro&page=home, index.html?lang=en&page=archive&year=2025, index.html?page=speaker&id=diana-sahy&lang=en. Old standalone URLs are not retained.
+
+## Archive-based content (2027)
+
+- Source: official BIO.T.A. 2023–2026 offline archive supplied by the organisers. Historical documents are original files, stored locally.
+- Registration formats, prior fees and inclusions are clearly labelled as historical guidance. Do not activate 2027 payments or registration until fees, dates, eligibility, refund policy, template, form and university link are confirmed.
+- The 2025 and 2026 committee lists and collaborators appear in the archive only. Current edition committee members and partners remain pending.

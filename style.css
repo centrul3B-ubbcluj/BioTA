@@ -145,9 +145,9 @@ body{width:calc(100% - 48px);max-width:1280px} img{max-width:100%;height:auto} m
 /* Full-bleed illustrated headers: preserve proportions and crop to the card width. */
 #themes .tile:nth-child(n) .discipline-photo{width:calc(100% + 36px);max-width:none;transform:none;object-fit:cover;object-position:50% 18%;height:100px;margin:0 -18px 3px;opacity:1;}
 /* Oversized artwork, cropped at the tile edges without distortion. */
-#themes .tile:nth-child(1) .discipline-photo{width:calc(120% + 43.2px);margin-inline:calc(-10% - 21.6px);object-position:50% 19%;}
+#themes .tile:nth-child(1) .discipline-photo{width:calc(155% + 55.8px);margin-left:calc(-45% - 34.2px);margin-right:calc(-10% - 21.6px);object-position:50% 32%;}
 #themes .tile:nth-child(2) .discipline-photo{width:calc(175% + 63px);margin-inline:calc(-37.5% - 31.5px);object-position:50% 48%;}
-#themes .tile:nth-child(3) .discipline-photo{width:calc(140% + 50.4px);margin-inline:calc(-20% - 25.2px);object-position:50% 28%;}
+#themes .tile:nth-child(3) .discipline-photo{width:calc(175% + 63px);margin-left:calc(-22% - 25.92px);margin-right:calc(-53% - 37.08px);object-position:50% 32%;}
 /* Conference title lockup: two-line brand matches the height of the year. */
 .hero h1.hero-lockup{font-size:clamp(56px,8.75vw,120px);display:flex;align-items:center;gap:.12em;line-height:1;white-space:nowrap;letter-spacing:-.045em;}
 .hero h1 .hero-brand{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:.035em;font:inherit;line-height:1;}
@@ -155,3 +155,28 @@ body{width:calc(100% - 48px);max-width:1280px} img{max-width:100%;height:auto} m
 .hero h1 .hero-brand .symposium-label{font-size:.225em;line-height:1;letter-spacing:.14em;margin:0;font-weight:500;}
 .hero h1 .hero-year{font-size:1.06em;line-height:.879em;font-weight:400;letter-spacing:-.055em;}
 @media(max-width:760px){.hero h1.hero-lockup{font-size:clamp(55px,13vw,82px);}}
+
+/* BioTA archive tile: frame the three participants in the supplied conference photograph. */
+.hub-link#archive .photo-strip{object-position:center 45%;}
+
+/* Attendee guide tile: frame the authentic BioTA poster discussion. */
+.hub-link[href="#attendee"] .photo-strip{object-position:center 42%;}
+
+/* Scientific programme: focus the header crop on the lecture audience. */
+.hub-link[href="#programme"] .photo-strip{object-position:center 73%;}
+
+/* Meeting prizes: show the books and participants in the supplied photograph. */
+.hub-link[href="#prizes"] .photo-strip{object-position:center 73%;}
+
+/* Registration: frame the BioTA badges and green lanyards. */
+.hub-link[href="#registration"] .photo-strip{object-position:center 47%;}
+
+/* Code of conduct: focus on the poster-session participants. */
+.hub-link[href="#conduct"] .photo-strip{object-position:center 37%;}
+
+/* Invited speakers: focus on the lecturer and audience. */
+.hub-link[href="#speakers"] .photo-strip{object-position:center 76%;}
+
+/* Respect hidden state for registration and all archive years. */
+#reglink[hidden],#archive-2023[hidden],#archive-2024[hidden]{display:none!important}
+#registration .tile ol{padding-left:1.35em;margin:0} #registration .tile li+li{margin-top:.45em}
