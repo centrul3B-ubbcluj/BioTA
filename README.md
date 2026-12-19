@@ -14,3 +14,8 @@ New routes: index.html?lang=ro&page=home, index.html?lang=en&page=archive&year=2
 - Source: official BIO.T.A. 2023–2026 offline archive supplied by the organisers. Historical documents are original files, stored locally.
 - Registration formats, prior fees and inclusions are clearly labelled as historical guidance. Do not activate 2027 payments or registration until fees, dates, eligibility, refund policy, template, form and university link are confirmed.
 - The 2025 and 2026 committee lists and collaborators appear in the archive only. Current edition committee members and partners remain pending.
+
+## Scientific perspectives
+- themes.json: editable history, present research directions, infrastructure and official source links in EN/RO/HU.
+- Example: index.html?lang=en&page=theme&topic=molecular (topics: molecular, earth, ecology).
+- The three scientific perspective cards open the respective pages. Departmental descriptions are summaries of official sources, not independent rankings.

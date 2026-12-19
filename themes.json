@@ -1,0 +1,389 @@
+{
+  "en": {
+    "labels": {
+      "back": "Back to scientific themes",
+      "history": "Historical roots",
+      "current": "Research today",
+      "areas": "Research directions",
+      "infrastructure": "Research infrastructure and training",
+      "biota": "At BioTA",
+      "sources": "Official sources and further reading",
+      "other": "Other scientific perspectives"
+    },
+    "molecular": {
+      "title": "Molecular biology & biotechnology",
+      "history": "Cluj’s university tradition in the natural sciences dates to 1872. Early teaching in physiology, botany and zoology developed into biochemistry, biophysics and genetics; the work of Nicolae Coman, who established a population genetics laboratory, is among the milestones. The Faculty of Biology and Geology took its present institutional form in 1994.",
+      "current": "Today the Department of Molecular Biology and Biotechnology brings together molecular, cellular and organismal approaches. The Centre 3B, established in 2016, provides an interdisciplinary setting for basic and applied life-science research.",
+      "areas": [
+        "Molecular genetics, genomics and cellular biology",
+        "Plant and microbial biotechnology; plant–environment interactions",
+        "Biochemistry, biophysics and microbial ecology",
+        "Molecular anthropology and bioarchaeology"
+      ],
+      "infrastructure": "Teaching and research are supported by specialised laboratories, including molecular biology and cell imaging facilities, with opportunities for undergraduate, master’s and doctoral research through the faculty’s programmes.",
+      "biota": "This theme welcomes work connecting genes, cells and organisms to biotechnological applications and environmental or evolutionary questions.",
+      "links": [
+        {
+          "label": "Faculty history",
+          "url": "https://biogeo.ubbcluj.ro/istoric/"
+        },
+        {
+          "label": "Department research",
+          "url": "https://biogeo.ubbcluj.ro/pages/biologie/?page_id=136942"
+        },
+        {
+          "label": "Centre 3B laboratories",
+          "url": "https://centru3b.centre.ubbcluj.ro/laboratoare/"
+        },
+        {
+          "label": "Selected publications",
+          "url": "https://centru3b.centre.ubbcluj.ro/publicatii/"
+        },
+        {
+          "label": "Faculty reports",
+          "url": "https://biogeo.ubbcluj.ro/rapoartele-facultatii/"
+        },
+        {
+          "label": "Research facilities",
+          "url": "https://biogeo.ubbcluj.ro/dotari-si-facilitati/"
+        }
+      ]
+    },
+    "earth": {
+      "title": "Earth sciences & ecosystem dynamics",
+      "history": "Geology has been taught at Cluj since the establishment of the university in 1872. Antal Koch helped build the local geological school and enriched its mineralogical and palaeontological collections. The university’s geological traditions continued after 1919 and became part of the Faculty of Biology and Geology in 1994.",
+      "current": "The Department of Geology and the Centre for Integrated Geological Research investigate Earth materials, processes and past environments. Their work connects observations from the geological record with questions about environmental dynamics over different timescales.",
+      "areas": [
+        "Mineralogy, petrology and geochemistry",
+        "Sedimentology, stratigraphy and palaeontology",
+        "Quaternary geology, palaeoecology and palaeoenvironmental reconstruction",
+        "Applied geology, geological mapping and karst research"
+      ],
+      "infrastructure": "Students and researchers draw on geological laboratories, fieldwork and the university’s mineralogy and palaeontology–stratigraphy collections. The department also supports scientific exchange through Studia UBB – Geologia.",
+      "biota": "This theme brings geological and ecological perspectives together to discuss Earth history, environmental change and the responses of ecosystems.",
+      "links": [
+        {
+          "label": "History of the university museums",
+          "url": "https://muzee.ubbcluj.ro/despre-2/"
+        },
+        {
+          "label": "Geology department research",
+          "url": "https://biogeo.ubbcluj.ro/pages/geologie/?page_id=136969"
+        },
+        {
+          "label": "Department expertise",
+          "url": "https://biogeo.ubbcluj.ro/pages/geologie/?lang=en&page_id=137137"
+        },
+        {
+          "label": "Research facilities",
+          "url": "https://biogeo.ubbcluj.ro/dotari-si-facilitati/"
+        },
+        {
+          "label": "Faculty reports",
+          "url": "https://biogeo.ubbcluj.ro/rapoartele-facultatii/"
+        }
+      ]
+    },
+    "ecology": {
+      "title": "Ecology & biodiversity conservation",
+      "history": "The natural-history tradition in Cluj stretches back to the nineteenth century. Emil Racoviță and Alexandru Borza helped shape the development of local zoology, speleology and botany in the twentieth century. The botanical garden, zoological collections and herbarium connect that heritage to present-day research.",
+      "current": "Research is carried out in the Department of Taxonomy and Ecology, the Hungarian Department of Biology and Ecology and the laboratories of Centre 3B. These groups link species identification and natural history to quantitative ecology, evolution and conservation.",
+      "areas": [
+        "Species and community ecology; taxonomy and biodiversity inventories",
+        "Evolutionary ecology and animal–plant interactions",
+        "Insect ecology, sociobiology and hydrobiology",
+        "Vegetation ecology, invasive species, biomonitoring and conservation"
+      ],
+      "infrastructure": "The faculty’s botanical garden, museums, living collections and field stations support both research and training. Centre 3B’s projects and publications document work on terrestrial and aquatic systems, including conservation and environmental monitoring.",
+      "biota": "This theme offers a forum for field and laboratory studies, ecological modelling, biodiversity monitoring and conservation across spatial and temporal scales.",
+      "links": [
+        {
+          "label": "Faculty history",
+          "url": "https://biogeo.ubbcluj.ro/istoric/"
+        },
+        {
+          "label": "Taxonomy and Ecology research",
+          "url": "https://biogeo.ubbcluj.ro/pages/taxonomie/?page_id=137395"
+        },
+        {
+          "label": "Hungarian Department of Biology and Ecology",
+          "url": "https://biogeo.ubbcluj.ro/pages/biologielm/"
+        },
+        {
+          "label": "Faculty departments",
+          "url": "https://biogeo.ubbcluj.ro/en/departments-and-staff/"
+        },
+        {
+          "label": "Centre 3B laboratories",
+          "url": "https://centru3b.centre.ubbcluj.ro/laboratoare/"
+        },
+        {
+          "label": "Centre 3B projects",
+          "url": "https://centru3b.centre.ubbcluj.ro/proiecte/"
+        },
+        {
+          "label": "Publications",
+          "url": "https://centru3b.centre.ubbcluj.ro/publicatii/"
+        }
+      ]
+    }
+  },
+  "ro": {
+    "labels": {
+      "back": "Înapoi la temele științifice",
+      "history": "Repere istorice",
+      "current": "Cercetarea astăzi",
+      "areas": "Direcții de cercetare",
+      "infrastructure": "Infrastructură și formare academică",
+      "biota": "La BioTA",
+      "sources": "Surse oficiale și lecturi suplimentare",
+      "other": "Alte perspective științifice"
+    },
+    "molecular": {
+      "title": "Biologie moleculară și biotehnologie",
+      "history": "Tradiția universitară clujeană în științele naturii datează din 1872. Fiziologia, botanica și zoologia au fost urmate de dezvoltarea biochimiei, biofizicii și geneticii. Printre repere se numără activitatea lui Nicolae Coman, fondator al unui laborator de genetică a populațiilor. Facultatea de Biologie și Geologie a căpătat forma instituțională actuală în 1994.",
+      "current": "Departamentul de Biologie Moleculară și Biotehnologie reunește astăzi abordări moleculare, celulare și organismale. Centrul 3B, înființat în 2016, oferă un cadru interdisciplinar pentru cercetarea fundamentală și aplicată în științele vieții.",
+      "areas": [
+        "Genetică moleculară, genomică și biologie celulară",
+        "Biotehnologii vegetale și microbiene; interacțiuni plante–mediu",
+        "Biochimie, biofizică și ecologie microbiană",
+        "Antropologie moleculară și bioarheologie"
+      ],
+      "infrastructure": "Laboratoarele specializate, inclusiv cele de biologie moleculară și imagistică celulară, susțin cercetarea și formarea studenților la nivel de licență, masterat și doctorat.",
+      "biota": "Secțiunea primește lucrări care leagă studiul genelor, celulelor și organismelor de aplicațiile biotehnologice și de întrebări evolutive sau de mediu.",
+      "links": [
+        {
+          "label": "Istoricul facultății",
+          "url": "https://biogeo.ubbcluj.ro/istoric/"
+        },
+        {
+          "label": "Cercetarea departamentului",
+          "url": "https://biogeo.ubbcluj.ro/pages/biologie/?page_id=136942"
+        },
+        {
+          "label": "Laboratoarele Centrului 3B",
+          "url": "https://centru3b.centre.ubbcluj.ro/laboratoare/"
+        },
+        {
+          "label": "Publicații",
+          "url": "https://centru3b.centre.ubbcluj.ro/publicatii/"
+        },
+        {
+          "label": "Rapoartele facultății",
+          "url": "https://biogeo.ubbcluj.ro/rapoartele-facultatii/"
+        },
+        {
+          "label": "Dotări și facilități",
+          "url": "https://biogeo.ubbcluj.ro/dotari-si-facilitati/"
+        }
+      ]
+    },
+    "earth": {
+      "title": "Științele Pământului și dinamica ecosistemelor",
+      "history": "Învățământul geologic clujean datează de la înființarea universității în 1872. Antal Koch a contribuit la formarea școlii geologice locale și la îmbogățirea colecțiilor de mineralogie și paleontologie. Tradiția cercetării geologice a continuat după 1919, iar din 1994 geologia face parte din Facultatea de Biologie și Geologie.",
+      "current": "Departamentul de Geologie și Centrul de Cercetări Geologice Integrate studiază materialele, procesele și mediile din trecutul Pământului. Rezultatele din arhiva geologică sunt puse în legătură cu dinamica mediului la scări temporale diferite.",
+      "areas": [
+        "Mineralogie, petrologie și geochimie",
+        "Sedimentologie, stratigrafie și paleontologie",
+        "Geologia Cuaternarului, paleoecologie și reconstrucția paleomediilor",
+        "Geologie aplicată, cartare geologică și cercetarea carstului"
+      ],
+      "infrastructure": "Laboratoarele de geologie, practica de teren și colecțiile universitare de mineralogie și paleontologie–stratigrafie susțin activitatea științifică. Revista Studia UBB – Geologia contribuie la comunicarea rezultatelor.",
+      "biota": "Secțiunea pune în dialog geologia și ecologia pentru a aborda istoria Pământului, schimbările de mediu și răspunsurile ecosistemelor.",
+      "links": [
+        {
+          "label": "Istoricul muzeelor UBB",
+          "url": "https://muzee.ubbcluj.ro/despre-2/"
+        },
+        {
+          "label": "Cercetarea departamentului de geologie",
+          "url": "https://biogeo.ubbcluj.ro/pages/geologie/?page_id=136969"
+        },
+        {
+          "label": "Competențele departamentului",
+          "url": "https://biogeo.ubbcluj.ro/pages/geologie/?lang=en&page_id=137137"
+        },
+        {
+          "label": "Dotări și facilități",
+          "url": "https://biogeo.ubbcluj.ro/dotari-si-facilitati/"
+        },
+        {
+          "label": "Rapoartele facultății",
+          "url": "https://biogeo.ubbcluj.ro/rapoartele-facultatii/"
+        }
+      ]
+    },
+    "ecology": {
+      "title": "Ecologie și conservarea biodiversității",
+      "history": "Tradiția clujeană a studiului naturii își are rădăcinile în secolul al XIX-lea. În secolul XX, Emil Racoviță și Alexandru Borza au marcat dezvoltarea zoologiei, speologiei și botanicii. Grădina Botanică, colecțiile zoologice și herbarul leagă acest patrimoniu de cercetarea contemporană.",
+      "current": "Activitățile de cercetare se desfășoară în Departamentul de Taxonomie și Ecologie, Departamentul de Biologie și Ecologie al liniei maghiare și în laboratoarele Centrului 3B. Acestea îmbină identificarea speciilor și istoria naturală cu ecologia cantitativă, evoluția și conservarea.",
+      "areas": [
+        "Ecologia speciilor și comunităților; taxonomie și inventarierea biodiversității",
+        "Ecologie evolutivă și interacțiuni plante–animale",
+        "Ecologia insectelor, sociobiologie și hidrobiologie",
+        "Ecologia vegetației, specii invazive, biomonitorizare și conservare"
+      ],
+      "infrastructure": "Grădina Botanică, muzeele, colecțiile vii și stațiunile de teren susțin cercetarea și instruirea. Proiectele și publicațiile Centrului 3B reflectă studiul ecosistemelor terestre și acvatice, monitorizarea mediului și conservarea.",
+      "biota": "Secțiunea oferă un cadru pentru studiile de teren și laborator, modelarea ecologică, monitorizarea și conservarea biodiversității la scări spațiale și temporale diferite.",
+      "links": [
+        {
+          "label": "Istoricul facultății",
+          "url": "https://biogeo.ubbcluj.ro/istoric/"
+        },
+        {
+          "label": "Cercetare în taxonomie și ecologie",
+          "url": "https://biogeo.ubbcluj.ro/pages/taxonomie/?page_id=137395"
+        },
+        {
+          "label": "Departamentul de Biologie și Ecologie al liniei maghiare",
+          "url": "https://biogeo.ubbcluj.ro/pages/biologielm/"
+        },
+        {
+          "label": "Departamentele facultății",
+          "url": "https://biogeo.ubbcluj.ro/en/departments-and-staff/"
+        },
+        {
+          "label": "Laboratoarele Centrului 3B",
+          "url": "https://centru3b.centre.ubbcluj.ro/laboratoare/"
+        },
+        {
+          "label": "Proiectele Centrului 3B",
+          "url": "https://centru3b.centre.ubbcluj.ro/proiecte/"
+        },
+        {
+          "label": "Publicații",
+          "url": "https://centru3b.centre.ubbcluj.ro/publicatii/"
+        }
+      ]
+    }
+  },
+  "hu": {
+    "labels": {
+      "back": "Vissza a tudományos témákhoz",
+      "history": "Történeti gyökerek",
+      "current": "A kutatás ma",
+      "areas": "Kutatási irányok",
+      "infrastructure": "Kutatási infrastruktúra és képzés",
+      "biota": "A BioTA szimpóziumon",
+      "sources": "Hivatalos források és további olvasnivalók",
+      "other": "További tudományos nézőpontok"
+    },
+    "molecular": {
+      "title": "Molekuláris biológia és biotechnológia",
+      "history": "A kolozsvári egyetemi természettudományos képzés hagyománya 1872-ig nyúlik vissza. A fiziológia, a növénytan és az állattan mellett később a biokémia, a biofizika és a genetika is önálló kutatási irányként fejlődött. Fontos állomás Nicolae Coman populációgenetikai laboratóriumának létrehozása. A Biológia és Geológia Kar 1994-ben nyerte el mai intézményi formáját.",
+      "current": "A Molekuláris Biológia és Biotechnológia Tanszék ma a molekuláris, sejtes és szervezetszintű megközelítéseket kapcsolja össze. A 2016-ban létrehozott 3B Központ interdiszciplináris hátteret biztosít az alap- és alkalmazott élettudományi kutatásokhoz.",
+      "areas": [
+        "Molekuláris genetika, genomika és sejtbiológia",
+        "Növényi és mikrobiális biotechnológia; növény–környezet kölcsönhatások",
+        "Biokémia, biofizika és mikrobiális ökológia",
+        "Molekuláris antropológia és bioarcheológia"
+      ],
+      "infrastructure": "A szaklaboratóriumok, többek között a molekuláris biológiai és sejtképalkotó infrastruktúra, az alap-, mester- és doktori képzésben részt vevő hallgatók kutatásait is támogatják.",
+      "biota": "A szekció a gének, sejtek és élőlények vizsgálatát a biotechnológiai alkalmazásokkal, az evolúciós és környezeti kérdésekkel összekapcsoló eredményeket várja.",
+      "links": [
+        {
+          "label": "A kar története",
+          "url": "https://biogeo.ubbcluj.ro/istoric/"
+        },
+        {
+          "label": "Tanszéki kutatások",
+          "url": "https://biogeo.ubbcluj.ro/pages/biologie/?page_id=136942"
+        },
+        {
+          "label": "A 3B Központ laboratóriumai",
+          "url": "https://centru3b.centre.ubbcluj.ro/laboratoare/"
+        },
+        {
+          "label": "Publikációk",
+          "url": "https://centru3b.centre.ubbcluj.ro/publicatii/"
+        },
+        {
+          "label": "Kari jelentések",
+          "url": "https://biogeo.ubbcluj.ro/rapoartele-facultatii/"
+        },
+        {
+          "label": "Kutatási infrastruktúra",
+          "url": "https://biogeo.ubbcluj.ro/dotari-si-facilitati/"
+        }
+      ]
+    },
+    "earth": {
+      "title": "Földtudományok és az ökoszisztémák dinamikája",
+      "history": "A földtudományok kolozsvári egyetemi oktatása 1872-ben kezdődött. Koch Antal meghatározó szerepet játszott a helyi földtani iskola kialakításában, valamint az ásványtani és őslénytani gyűjtemények gyarapításában. A földtani képzés 1919 után is folytatódott, 1994-től pedig a Biológia és Geológia Kar keretében működik.",
+      "current": "A Geológia Tanszék és az Integrált Földtani Kutatások Központja a Föld anyagait, folyamatait és egykori környezeteit vizsgálja. A földtani múlt nyomainak feltárása különböző időléptékű környezeti változások megértéséhez járul hozzá.",
+      "areas": [
+        "Ásványtan, kőzettan és geokémia",
+        "Üledékföldtan, rétegtan és őslénytan",
+        "Negyedidőszaki földtan, paleoökológia és az egykori környezetek rekonstrukciója",
+        "Alkalmazott földtan, földtani térképezés és karsztkutatás"
+      ],
+      "infrastructure": "A földtani laboratóriumok, terepgyakorlatok és az egyetemi ásványtani, őslénytani-rétegtani gyűjtemények egyaránt segítik a kutatást. A Studia UBB – Geologia folyóirat a szakmai eredmények közléséhez járul hozzá.",
+      "biota": "A szekció a geológia és az ökológia nézőpontjait kapcsolja össze a földtörténet, a környezeti változások és az ökoszisztémák válaszainak megértésében.",
+      "links": [
+        {
+          "label": "Az egyetemi múzeumok története",
+          "url": "https://muzee.ubbcluj.ro/despre-2/"
+        },
+        {
+          "label": "A Geológia Tanszék kutatásai",
+          "url": "https://biogeo.ubbcluj.ro/pages/geologie/?page_id=136969"
+        },
+        {
+          "label": "Tanszéki szakterületek",
+          "url": "https://biogeo.ubbcluj.ro/pages/geologie/?lang=en&page_id=137137"
+        },
+        {
+          "label": "Kutatási infrastruktúra",
+          "url": "https://biogeo.ubbcluj.ro/dotari-si-facilitati/"
+        },
+        {
+          "label": "Kari jelentések",
+          "url": "https://biogeo.ubbcluj.ro/rapoartele-facultatii/"
+        }
+      ]
+    },
+    "ecology": {
+      "title": "Ökológia és biodiverzitás-védelem",
+      "history": "A kolozsvári természetrajzi kutatások gyökerei a 19. századra nyúlnak vissza. A 20. századi állattan, barlangbiológia és növénytan fejlődésében Emil Racoviță és Alexandru Borza meghatározó szerepet játszott. A Botanikus Kert, az állattani gyűjtemények és a herbárium ma is összekapcsolják ezt az örökséget a jelen kutatásaival.",
+      "current": "A Taxonómia és Ökológia Tanszék, a Magyar Biológia és Ökológia Tanszék, valamint a 3B Központ laboratóriumai a fajok és élőhelyek megismerését a kvantitatív ökológia, az evolúció és a természetvédelem megközelítéseivel ötvözik.",
+      "areas": [
+        "Faj- és közösségökológia; taxonómia és biodiverzitás-felmérések",
+        "Evolúciós ökológia és növény–állat kölcsönhatások",
+        "Rovarökológia, szociobiológia és hidrobiológia",
+        "Vegetációökológia, inváziós fajok, biomonitorozás és természetvédelem"
+      ],
+      "infrastructure": "A Botanikus Kert, a múzeumok, az élő gyűjtemények és a terepi állomások a kutatást és a képzést egyaránt szolgálják. A 3B Központ projektjei és publikációi a szárazföldi és vízi ökológiai rendszerekre, a környezeti monitorozásra és a természetvédelemre is kiterjednek.",
+      "biota": "A szekció a terepi és laboratóriumi kutatások, az ökológiai modellezés, a biodiverzitás-monitorozás és a természetvédelem különböző tér- és időléptékű eredményeinek ad fórumot.",
+      "links": [
+        {
+          "label": "A kar története",
+          "url": "https://biogeo.ubbcluj.ro/istoric/"
+        },
+        {
+          "label": "Taxonómiai és ökológiai kutatások",
+          "url": "https://biogeo.ubbcluj.ro/pages/taxonomie/?page_id=137395"
+        },
+        {
+          "label": "Magyar Biológiai és Ökológiai Intézet",
+          "url": "https://biogeo.ubbcluj.ro/pages/biologielm/"
+        },
+        {
+          "label": "A kar tanszékei",
+          "url": "https://biogeo.ubbcluj.ro/en/departments-and-staff/"
+        },
+        {
+          "label": "A 3B Központ laboratóriumai",
+          "url": "https://centru3b.centre.ubbcluj.ro/laboratoare/"
+        },
+        {
+          "label": "A 3B Központ projektjei",
+          "url": "https://centru3b.centre.ubbcluj.ro/proiecte/"
+        },
+        {
+          "label": "Publikációk",
+          "url": "https://centru3b.centre.ubbcluj.ro/publicatii/"
+        }
+      ]
+    }
+  }
+}
