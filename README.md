@@ -33,3 +33,8 @@ New routes: index.html?lang=ro&page=home, index.html?lang=en&page=archive&year=2
 The editor does not require passwords, tokens, a database or ChatGPT. It does not authenticate editors because it cannot commit to or edit the hosted site: publishing remains restricted to repository collaborators. Unsaved changes exist only in the open browser tab, so export before closing or reloading. The preview is a simplified, isolated view, not a fully interactive copy of the public website. Use the local HTTP server to verify all pages before publication.
 
 The registration dates and public link are in conference.json; fee descriptions and payment instructions are in the localized registration section. The admin does not process payments or collect participant data. For new editions, manually review dates, year references, registration settings, prices and current speaker/committee lists in all languages.
+
+## Winter header photograph
+
+- Dave LZ, snow-covered Cluj-Napoca city centre, [Unsplash](https://unsplash.com/photos/a-view-of-a-city-from-a-high-point-of-view-b0VQ_liiXps). Reused under the [Unsplash License](https://unsplash.com/license).
+- The image is stored locally in `images/cluj-winter-city-centre.jpg`. The previous panoramic image is retained; edit the hero background in `style.css` to restore it. The seasonal snowfall remains unchanged.
