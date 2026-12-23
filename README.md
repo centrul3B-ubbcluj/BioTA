@@ -12,7 +12,7 @@ New routes: index.html?lang=ro&page=home, index.html?lang=en&page=archive&year=2
 ## Archive-based content (2027)
 
 - Source: official BIO.T.A. 2023–2026 offline archive supplied by the organisers. Historical documents are original files, stored locally.
-- Registration formats, prior fees and inclusions are clearly labelled as historical guidance. Do not activate 2027 payments or registration until fees, dates, eligibility, refund policy, template, form and university link are confirmed.
+- Registration dates and two confirmed 2027 fee categories are published. Other categories, inclusions, refund policy, template, form and university payment link remain pending. Do not activate registration or payments until the relevant official links and instructions are ready.
 - The 2025 and 2026 committee lists and collaborators appear in the archive only. Current edition committee members and partners remain pending.
 
 ## Scientific perspectives

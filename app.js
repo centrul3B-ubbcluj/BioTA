@@ -6,11 +6,13 @@ function setupRegistration(lang){
   if(!c.registrationOpen||!c.registrationClose) return;
   const locale={en:'en-GB',ro:'ro-RO',hu:'hu-HU'}[lang];
   const format=value=>new Intl.DateTimeFormat(locale,{day:'numeric',month:'long',timeZone:'UTC'}).format(new Date(value+'T00:00:00Z'));
-  const period=format(c.registrationOpen)+' – '+format(c.registrationClose);
+  const sameYear=c.registrationOpen.slice(0,4)===c.registrationClose.slice(0,4);
+  const full=value=>new Intl.DateTimeFormat(locale,{year:'numeric',day:'numeric',month:'long',timeZone:'UTC'}).format(new Date(value+'T00:00:00Z'));
+  const period=!sameYear?full(c.registrationOpen)+' – '+full(c.registrationClose):lang==='hu'?full(c.registrationOpen)+' – '+format(c.registrationClose):format(c.registrationOpen)+' – '+full(c.registrationClose);
   const messages={
-    en:['Registration period: ','Fees and payment arrangements are awaiting confirmation. Please do not make a payment until the official instructions are published.','Registration period: '],
-    ro:['Perioada de înscriere: ','Taxele și modalitățile de plată urmează să fie confirmate. Nu efectuați plăți înainte de publicarea instrucțiunilor oficiale.','Perioada de înscriere: '],
-    hu:['Regisztrációs időszak: ','A részvételi díjak és fizetési feltételek még nem véglegesek. A hivatalos tájékoztatás megjelenéséig ne fizess részvételi díjat.','A regisztrációs időszak: ']
+    en:['Registration period: ','Please do not make a payment until the official payment instructions are published.','Registration period: '],
+    ro:['Perioada de înscriere: ','Nu efectuați plăți înainte de publicarea instrucțiunilor oficiale.','Perioada de înscriere: '],
+    hu:['Regisztrációs időszak: ','A hivatalos fizetési tájékoztatás megjelenéséig ne fizess részvételi díjat.','A regisztrációs időszak: ']
   }[lang];
   document.querySelector('#status').textContent=period;
   document.querySelector('#regtext').textContent=messages[0]+period+(period.endsWith('.')?' ':'. ')+messages[1];

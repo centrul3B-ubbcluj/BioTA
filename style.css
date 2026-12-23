@@ -262,3 +262,6 @@ nav.menu-tree .lang-switch a{display:inline-flex;align-items:center;justify-cont
   filter:drop-shadow(0 1px 1px rgba(35,25,25,.22));
 }
 @media(max-width:760px){.hero h1 .hero-year.festive-year::before,.hero h1 .hero-year.festive-year::after{top:-.16em;height:.36em}}
+
+/* Current registration fees */
+.registration-fees{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:12px 0 16px}.registration-fees .tile{min-height:0;padding:20px 24px}.registration-fees h4{font-size:16px;line-height:1.4;margin:0 0 8px;letter-spacing:0}.registration-fees p{margin:0}.registration-fees strong{font-size:clamp(25px,3vw,34px);line-height:1.2;color:var(--ink)}.registration-fees span{font-size:15px;white-space:nowrap}@media(max-width:540px){.registration-fees{grid-template-columns:1fr}.registration-fees .tile{padding:16px 18px}}
